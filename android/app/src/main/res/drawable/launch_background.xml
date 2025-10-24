@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Modify this file to customize your launch splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fond dégradé similaire au SplashScreen Flutter -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#F8F9FA"
+                android:centerColor="#FFFFFF"
+                android:endColor="#F5F5F6"
+                android:angle="90" />
+        </shape>
+    </item>
+
+    <!-- Logo centré -->
+    <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@mipmap/ic_launcher" />
+    </item>
+</layer-list>
